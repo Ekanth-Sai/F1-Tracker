@@ -15,7 +15,7 @@
     "@mui/icons-material": "^7.3.8",
     "@mui/material": "^7.3.8",
     "@stomp/stompjs": "^7.3.0",
-    "axios": "^1.13.5",
+    "axios": "^1.22.0",
     "chart.js": "^4.5.1",
     "react": "^19.2.0",
     "react-chartjs-2": "^5.3.1",
